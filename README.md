@@ -109,3 +109,9 @@ python predict.py
 ## Disclaimer
 
 This project is developed for educational purposes. Synthetic data is used for additional analysis, and model performance on the original Iris dataset should not be interpreted as a guarantee of real-world accuracy.
+
+Author
+
+Rupam Banerjee
+
+MCA Student | Aspiring AI & Machine Learning Engineer
