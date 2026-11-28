@@ -112,6 +112,4 @@ This project is developed for educational purposes. Synthetic data is used for a
 
 Author
 
-Rupam Banerjee
-
 MCA Student | Aspiring AI & Machine Learning Engineer
