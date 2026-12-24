@@ -15,7 +15,6 @@ from sklearn.metrics import accuracy_score
 # ==========================================
 
 iris = load_iris(as_frame=True)
-
 X = iris.data
 y = iris.target
 
