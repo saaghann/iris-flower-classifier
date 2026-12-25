@@ -12,7 +12,6 @@ from sklearn.metrics import (
    
 # Load dataset
 df = pd.read_csv("data/iris_dataset.csv")
-
 # Separate features and target
 X = df.drop("species", axis=1)
 y = df["species"]
