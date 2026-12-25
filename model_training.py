@@ -15,7 +15,6 @@ df = pd.read_csv("data/iris_dataset.csv")
 # Separate features and target
 X = df.drop("species", axis=1)
 y = df["species"]
-  
 # Split dataset into training and testing sets
 X_train, X_test, y_train, y_test = train_test_split(
     X,
