@@ -5,8 +5,7 @@ import seaborn as sns
 
 # Load dataset
 df = pd.read_csv("data/iris_dataset.csv")
- 
-# 1. Basic information
+ # 1. Basic information
 print("========== DATASET OVERVIEW ==========")
 print("Shape:", df.shape)
 print("\nFirst 5 records:")
